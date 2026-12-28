@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08030b">
+<title>Happy Birthday, 𝑁𝑎𝑔ℎ𝑎𝑚 ♡</title>
+<style>
+:root{--pink:#ff4fa3;--pale:#ffd8ed;--bg:#08030b}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:#fff;font-family:Georgia,'Times New Roman',serif}
+body{overflow-x:hidden}#scene{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:28px 18px 60px;isolation:isolate;overflow:hidden}
+#scene:before{content:"";position:absolute;inset:-20%;z-index:-3;background:radial-gradient(ellipse at 50% 45%,#57103b 0%,#22091f 35%,#08030b 68%);animation:glow 8s ease-in-out infinite alternate}
+@keyframes glow{to{transform:scale(1.13);filter:hue-rotate(12deg)}}
+#particles{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.eyebrow{color:#ffb5dc;letter-spacing:.25em;text-transform:uppercase;font:10px Arial,sans-serif;margin:0 0 15px}
+h1{font-weight:normal;font-size:clamp(38px,10vw,68px);line-height:1.05;margin:0;text-shadow:0 0 12px #ff4fa3,0 0 34px #ff168a99}
+.name{color:var(--pale);font-style:italic;font-size:clamp(25px,6vw,39px);margin-top:12px;text-shadow:0 0 18px #ff4fa3}
+.heart-wrap{position:relative;width:min(62vw,235px);aspect-ratio:1;margin:22px auto 14px;display:grid;place-items:center;filter:drop-shadow(0 0 18px #ff168a99)}
+.heart{position:relative;width:74%;height:74%;animation:beat 2s ease-in-out infinite;filter:drop-shadow(0 0 12px #ff4fa3) drop-shadow(0 0 25px #ff168a)}
+.heart:before,.heart:after{content:"";position:absolute;width:52%;height:80%;top:4%;border-radius:50% 50% 0 0;background:linear-gradient(135deg,#fff0fa,#ff8ac7 22%,#ff168a 52%,#790443);box-shadow:inset 5px 3px 10px #fff6,inset -8px -8px 14px #39001f88}
+.heart:before{left:50%;transform:rotate(-45deg);transform-origin:0 100%}.heart:after{left:0;transform:rotate(45deg);transform-origin:100% 100%}
+@keyframes beat{0%,100%{transform:scale(.94) rotate(-2deg)}50%{transform:scale(1.04) rotate(2deg)}}
+.orbit{position:absolute;inset:4%;border:1px solid #ff8ac766;border-radius:50%;transform:rotateX(67deg);animation:spin 9s linear infinite}.orbit:after{content:"✦";position:absolute;top:0;left:50%;color:#ffd3ec;text-shadow:0 0 12px #ff4fa3}
+@keyframes spin{to{transform:rotateX(67deg) rotate(360deg)}}
+.message{max-width:540px;color:#ffe2f2;font-size:clamp(16px,4vw,21px);line-height:1.65;margin:12px auto 18px}
+.sub{color:#ff9dce;font:10px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.buttons{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+button{color:white;background:#ff168a22;border:1px solid #ff8ac7aa;padding:12px 17px;border-radius:999px;font-size:14px;backdrop-filter:blur(8px);cursor:pointer}
+button:active{transform:scale(.97)}
+.hidden{display:none!important}.show{animation:fade 1s both}@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:min(100%,560px);margin:22px auto}
+.photo{margin:0;padding:7px 7px 12px;background:#fff0f8;border:1px solid #ff8ac777;border-radius:12px;box-shadow:0 0 24px #ff168a22;transform:rotate(-2deg)}
+.photo:nth-child(2){transform:rotate(2deg);margin-top:20px}
+.photo img{display:block;width:100%;height:clamp(185px,53vw,330px);object-fit:cover;border-radius:6px}
+.photo figcaption{color:#771747;font-size:13px;margin-top:10px}
+.cake{font-size:clamp(80px,22vw,130px);line-height:1.2;filter:drop-shadow(0 0 18px #ff4fa3);animation:beat 2s infinite}
+.footer{position:fixed;bottom:12px;left:0;right:0;color:#d98ab4;opacity:.8;font:9px Arial,sans-serif;letter-spacing:.16em;text-align:center;pointer-events:none}
+.tiny{position:fixed;bottom:-25px;color:#ff8ac7;text-shadow:0 0 12px #ff168a;pointer-events:none;animation:float 7s linear forwards;z-index:3}
+@keyframes float{to{transform:translateY(-115vh) rotate(40deg);opacity:0}}
+@media(max-width:380px){.gallery{gap:7px}.photo{padding:5px 5px 9px}.photo img{height:190px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+</style>
+</head>
+<body>
+<main id="scene">
+<canvas id="particles"></canvas>
+<section id="intro">
+<p class="eyebrow">A little universe made just for you</p>
+<h1>Happy Birthday</h1><div class="name">𝑁𝑎𝑔ℎ𝑎𝑚</div>
+<div class="heart-wrap"><div class="orbit"></div><div class="heart"></div></div>
+<p class="message">A new chapter, a thousand little dreams,<br>and a whole universe of reasons to smile. ♡</p>
+<p class="sub">Tonight, the stars are celebrating you</p>
+<div class="buttons"><button id="open">Open your birthday surprise ♡</button><button class="music">♫ Turn music on</button></div>
+</section>
+<section id="memories" class="hidden">
+<p class="eyebrow">Little moments, lovely memories</p><h1>Look how far you’ve bloomed</h1>
+<div class="gallery">
+<figure class="photo"><img src="assets/nagham-childhood.jpg" alt="A childhood memory of Nagham"><figcaption>Little Nagham ♡</figcaption></figure>
+<figure class="photo"><img src="assets/nagham-now.jpg" alt="Nagham today"><figcaption>Growing into her own light ✨</figcaption></figure>
+</div>
+<p class="message">From tiny beginnings to beautiful new chapters — may life keep giving you reasons to glow.</p>
+<div class="buttons"><button id="cakeButton">One last surprise 🎂</button><button class="music">♫ Turn music on</button></div>
+</section>
+<section id="ending" class="hidden">
+<p class="eyebrow">This moment is all yours</p><h1>Happy Birthday</h1><div class="name">𝑁𝑎𝑔ℎ𝑎𝑚</div>
+<div class="cake">🎂</div>
+<p class="message">May your days be soft, your heart be brave,<br>your dreams grow wild, and your year shine bright.<br><span style="color:#ff9dce">You deserve beautiful things. ♡</span></p>
+<div class="heart-wrap" style="width:110px;margin:0 auto"><div class="heart"></div></div>
+<div class="buttons"><button id="again">Watch it again ↻</button><button class="music">♫ Turn music on</button></div>
+</section>
+<div class="footer">✦ MADE WITH LOVE FOR 𝑁𝑎𝑔ℎ𝑎𝑚 ✦</div>
+</main>
+<script>
+const canvas=document.getElementById('particles'),ctx=canvas.getContext('2d');let pts=[];
+function resize(){const d=Math.min(devicePixelRatio||1,2);canvas.width=innerWidth*d;canvas.height=innerHeight*d;canvas.style.width=innerWidth+'px';canvas.style.height=innerHeight+'px';ctx.setTransform(d,0,0,d,0,0);pts=Array.from({length:Math.min(70,Math.floor(innerWidth/5))},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.7+.4,v:Math.random()*.45+.1,a:Math.random()*.65+.15}))}
+function draw(){ctx.clearRect(0,0,innerWidth,innerHeight);for(const p of pts){p.y-=p.v;if(p.y<0){p.y=innerHeight;p.x=Math.random()*innerWidth}ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,7);ctx.fillStyle=`rgba(255,145,205,${p.a})`;ctx.shadowBlur=10;ctx.shadowColor='#ff168a';ctx.fill()}requestAnimationFrame(draw)}resize();draw();addEventListener('resize',resize);
+setInterval(()=>{const e=document.createElement('span');e.className='tiny';e.textContent=['♡','♥','✦','✧'][Math.floor(Math.random()*4)];e.style.left=Math.random()*100+'vw';e.style.fontSize=12+Math.random()*24+'px';document.body.append(e);setTimeout(()=>e.remove(),7200)},550);
+function show(id){['intro','memories','ending'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id));window.scrollTo({top:0,behavior:'smooth'})}
+document.getElementById('open').onclick=()=>show('memories');document.getElementById('cakeButton').onclick=()=>show('ending');document.getElementById('again').onclick=()=>show('intro');
+let ac,gain,osc,playing=false;
+function musicToggle(){if(!ac){const AC=window.AudioContext||window.webkitAudioContext;if(!AC){alert('Audio is not supported in this browser.');return}ac=new AC();gain=ac.createGain();gain.gain.value=.0001;gain.connect(ac.destination);osc=ac.createOscillator();osc.type='sine';osc.frequency.value=523.25;osc.connect(gain);osc.start()}if(ac.state==='suspended')ac.resume();playing=!playing;gain.gain.cancelScheduledValues(ac.currentTime);gain.gain.setTargetAtTime(playing?.035:.0001,ac.currentTime,.3);document.querySelectorAll('.music').forEach(b=>b.textContent=playing?'♫ Turn music off':'♫ Turn music on')}
+document.querySelectorAll('.music').forEach(b=>b.onclick=musicToggle);
+</script>
+</body></html>
